@@ -1,0 +1,38 @@
+DECLARE
+    V1 CHAR(1);
+BEGIN
+    V1 := 'D';
+    
+    CASE V1
+        WHEN 'A' THEN DBMS_OUTPUT.PUT_LINE('Excellent');
+        WHEN 'B' THEN DBMS_OUTPUT.PUT_LINE('Very Good');
+        WHEN 'C' THEN DBMS_OUTPUT.PUT_LINE('Good');
+        WHEN 'D' THEN DBMS_OUTPUT.PUT_LINE('Fair');
+        WHEN 'F' THEN DBMS_OUTPUT.PUT_LINE('Poor');
+        ELSE DBMS_OUTPUT.PUT_LINE('NO SUCH VALUE');
+    END CASE;
+END;
+
+-- SEARCHED CASE
+DECLARE
+    BONUS NUMBER;
+BEGIN
+    BONUS := 100;
+    CASE
+        WHEN BONUS >500 THEN DBMS_OUTPUT.PUT_LINE('Excellent');
+        WHEN BONUS <= 500 AND BONUS > 250 THEN DBMS_OUTPUT.PUT_LINE('Very Good');
+        WHEN BONUS <= 250 AND BONUS > 100 THEN DBMS_OUTPUT.PUT_LINE('Good');
+        ELSE DBMS_OUTPUT.PUT_LINE('Poor!!!');
+    END CASE;
+END;
+
+
+
+
+
+
+
+
+
+
+

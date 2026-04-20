@@ -1,0 +1,10 @@
+DECLARE
+    T TEST.c1%type;
+BEGIN
+    T:=20;
+    DELETE FROM TEST WHERE C1=T;
+    COMMIT;
+END;
+/
+
+SELECT * FROM TEST;
